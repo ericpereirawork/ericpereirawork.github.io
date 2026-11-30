@@ -33,6 +33,7 @@ window.SITE = {
   hero: {
     name: "Eric Pereira",
     location: "Mumbai, India · Open to opportunities in Dubai", // small line above the name; leave empty to hide
+    role: "Head of Post Production at OML (Only Much Louder)", // shown under the name; leave empty to hide
     tagline: "Post-production and AI video pipelines for entertainment and brand work.",
     quote:
       "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content.",

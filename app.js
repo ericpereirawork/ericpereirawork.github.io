@@ -241,6 +241,14 @@
   var hero = SITE.hero || {};
   if (hero.name) $('[data-hero="name"]').textContent = hero.name;
   if (hero.location) { var loc = $('[data-hero="location"]'); loc.textContent = hero.location; loc.hidden = false; }
+  var roleEl = $('[data-hero="role"]');
+  if (hero.role) {
+    // Bold the short company name (e.g. "OML") so it stands out on first read.
+    roleEl.textContent = "";
+    hero.role.split(/(\bOML\b)/).forEach(function (part) {
+      roleEl.appendChild(part === "OML" ? el("strong", null, part) : document.createTextNode(part));
+    });
+  } else if (hero.role === "") roleEl.hidden = true;
   if (hero.tagline) $('[data-hero="tagline"]').textContent = hero.tagline;
   if (hero.quote) $('[data-hero="quote"]').textContent = "“" + hero.quote + "”";
 
