@@ -65,7 +65,7 @@ window.SITE = {
         { title: "Mood Kharaab", artist: "Biswa Kalyan Rath", role: "", url: "https://youtu.be/V_c-oLhaR_4", views: 128494, cover: "" },
         { title: "Sushi", artist: "Biswa Kalyan Rath", role: "", url: "https://youtu.be/Q_tcVu5am68", views: 497785, cover: "" },
         { title: "Biswa Mast Aadmi", artist: "Biswa Kalyan Rath", role: "", url: "https://youtu.be/mcMqCGuvudA", views: 732037, cover: "" },
-        { title: "Who Are You", artist: "Rahul Subramanian", role: "", url: "https://youtu.be/o9Km_3wKA5g", views: 69590, cover: "" },
+        { title: "Who Are You? (Trailer)", artist: "Rahul Subramanian", role: "", url: "https://youtu.be/o9Km_3wKA5g", views: 69590, cover: "" },
         { title: "Rahul Talks To People", artist: "Prime Video India", role: "", url: "https://youtu.be/gMs8Kr2sQ5M", views: 185755, cover: "" },
         { title: "Madrasi Da", artist: "Aravind SA", role: "", url: "https://youtu.be/ytWhOADgi-w", views: 1292906, cover: "" },
         { title: "Papa Yaar", artist: "Zakir Khan · Netflix India", role: "", url: "https://youtu.be/9Su-b6V8UFg", views: 24854984, cover: "" },
@@ -194,8 +194,8 @@ window.SITE = {
   about: {
     paragraphs: [
       "I'm a creative producer, AI creative and Head of Post Production at Only Much Louder (OML), with 15 years in editing and post-production.",
-      "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content. At OML I lead a team of five editors and one AI editor across four divisions, combining hands-on generative workflows with editorial craft.",
-      "On Charged PRO's Run Riya Run, I was AI Creative Director on the nine-episode series, leading creative direction and post-production. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
+      "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content. At OML, I lead a team of five editors and one AI editor across four divisions, combining hands-on generative workflows with editorial craft.",
+      "I served as AI Creative Director on Charged PRO’s Run Riya Run, leading creative direction and post-production for the nine-episode series. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
     ],
   },
 
