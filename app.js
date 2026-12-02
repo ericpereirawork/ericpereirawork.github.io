@@ -125,7 +125,8 @@
     if (!link) pendingCount++;
 
     var c = el("article", "card" + (link ? " live" : "") + (item.span ? " span2" : ""));
-    var thumb = el("div", "thumb");
+    var thumb = el("div", "thumb" + (item.fit === "contain" && link && link.thumb ? " contain" : ""));
+    if (item.fit === "contain" && link && link.thumb) thumb.style.setProperty("--bg", "url(\"" + link.thumb.replace(/"/g, "%22") + "\")");
     if (link && link.thumb) {
       var img = el("img");
       img.alt = ""; img.loading = "lazy"; img.decoding = "async"; img.referrerPolicy = "no-referrer";
@@ -204,7 +205,7 @@
       return sec;
     }
 
-    var rail = el("div", "rail" + (cat.layout === "tall" ? " tall" : ""));
+    var rail = el("div", "rail" + (cat.layout === "tall" ? " tall" : cat.layout === "featured" ? " featured" : ""));
     rail.tabIndex = 0;
     rail.setAttribute("role", "group");
     rail.setAttribute("aria-label", cat.title + " projects, scrollable");
@@ -254,6 +255,10 @@
 
   /* ---------- Work ---------- */
   var catWrap = $("[data-categories]"), chips = $("[data-chips]");
+  if (SITE.selected && SITE.selected.items && SITE.selected.items.length) {
+    var sel = row({ id: SITE.selected.id || "selected", title: SITE.selected.title || "Selected Work", layout: "featured", items: SITE.selected.items }, true);
+    if (sel) { sel.classList.add("row-selected"); catWrap.parentNode.insertBefore(sel, catWrap); }
+  }
   (SITE.categories || []).forEach(function (cat) {
     var r = row(cat, true);
     if (!r) return;

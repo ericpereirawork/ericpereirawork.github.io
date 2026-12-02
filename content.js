@@ -39,6 +39,19 @@ window.SITE = {
       "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content.",
   },
 
+  // SELECTED WORK — a short row shown first under "Work", above the full gallery.
+  // Keep it to the strongest 3–4 pieces, each with a confirmed role.
+  // fit: "contain" shows a vertical cover whole inside the wide card.
+  selected: {
+    id: "selected",
+    title: "Selected Work",
+    items: [
+      { title: "Run Riya Run: Episode 1", artist: "Charged PRO · AI micro-drama", role: "AI Creative Director", url: "https://www.instagram.com/reel/DctGJWiyV55/", cover: "covers/charged-episode-1.jpg", fit: "contain" },
+      { title: "Who Are You?", artist: "Rahul Subramanian · Full stand-up special", role: "Editor", url: "https://www.youtube.com/watch?v=R-CFngU1qRY", cover: "" },
+      { title: "Jaadugari", artist: "Maahi · Official music video", role: "Post Head", url: "https://www.youtube.com/watch?v=23wy9R_YZGM", cover: "" },
+    ],
+  },
+
   // layout: "wide" = 16:9 cards, "tall" = 9:16 cards (reels)
   categories: [
     {
@@ -138,9 +151,9 @@ window.SITE = {
         title: "Brand Projects",
         layout: "tall",
         items: [
-          { title: "Run Riya Run: Teaser", artist: "Charged PRO · Micro drama", role: "Creative direction and post-production lead. Series: 8.6M+ views.", url: "https://www.instagram.com/reel/DcpjL0zy4Pt/", cover: "covers/charged-teaser.jpg" },
-          { title: "Run Riya Run: Episode 1", artist: "Charged PRO · Micro drama", role: "Creative direction and post-production lead.", url: "https://www.instagram.com/reel/DctGJWiyV55/", cover: "covers/charged-episode-1.jpg" },
-          { title: "Dad-Style Evolution", artist: "Myntra · Father's Day", role: "AI video pipeline for an AI-led Father's Day fashion film.", url: "https://www.instagram.com/reel/DZzaUT7J9ue/", cover: "covers/myntra-fathers-day.jpg" },
+          { title: "Run Riya Run: Teaser", artist: "Charged PRO · AI micro-drama, 9 episodes", role: "AI Creative Director", url: "https://www.instagram.com/reel/DcpjL0zy4Pt/", cover: "covers/charged-teaser.jpg" },
+          { title: "Run Riya Run: Episode 1", artist: "Charged PRO · AI micro-drama, 9 episodes", role: "AI Creative Director", url: "https://www.instagram.com/reel/DctGJWiyV55/", cover: "covers/charged-episode-1.jpg" },
+          { title: "Dad-Style Evolution: Process Sample", artist: "Myntra · Workflow sample, not the finished client film", role: "AI video pipeline", url: "https://www.instagram.com/reel/DZzaUT7J9ue/", cover: "covers/myntra-fathers-day.jpg" },
           { title: "End of Reason Sale", artist: "Myntra · AI video", role: "", url: "https://www.instagram.com/reel/DY9d6KZJH6t/", cover: "covers/myntra-end-of-reason-sale.jpg" },
           { title: "Fur Jaden × Batman Batpack", artist: "Fur Jaden", role: "", url: "https://www.instagram.com/reel/DYjRfSLuFjd/", cover: "covers/fur-jaden-batpack.jpg" },
         ],
@@ -180,9 +193,9 @@ window.SITE = {
 
   about: {
     paragraphs: [
-      "I'm an AI creative, director and Head of Post Production at Only Much Louder (OML), with an editing career running from 2011 to today.",
-      "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content. At OML I lead six editors and two AI artists across four divisions, combining hands-on generative workflows with editorial craft.",
-      "I led creative direction and post-production on Charged PRO's Run Riya Run: 9 episodes and 27 reels delivered in 45 days, with the series reaching 8.6M+ views. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
+      "I'm a creative producer, AI creative and Head of Post Production at Only Much Louder (OML), with 15 years in editing and post-production.",
+      "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content. At OML I lead post-production across four divisions, combining hands-on generative workflows with editorial craft.",
+      "I was AI Creative Director on Charged PRO's Run Riya Run, a nine-episode AI micro-drama, leading its creative direction and post-production. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
     ],
   },
 
@@ -195,6 +208,6 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/eric-pereira-82355260",   // full profile link
     imdb: "https://www.imdb.com/name/nm10890420/",
     instagram: "",  // full profile link
-    resume: "files/Eric-Pereira-CV.pdf",     // file path, e.g. "files/Eric-Pereira-Resume.pdf"
+    resume: "files/Eric-Pereira-Creative-Producer-CV.pdf",     // file path, e.g. "files/Eric-Pereira-Resume.pdf"
   },
 };
