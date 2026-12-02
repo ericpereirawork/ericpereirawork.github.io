@@ -195,7 +195,7 @@ window.SITE = {
     paragraphs: [
       "I'm a creative producer, AI creative and Head of Post Production at Only Much Louder (OML), with 15 years in editing and post-production.",
       "My work sits between traditional post-production and AI-generated video, spanning entertainment, advertising and digital content. At OML I lead a team of five editors and one AI editor across four divisions, combining hands-on generative workflows with editorial craft.",
-      "I was AI Creative Director on Charged PRO's Run Riya Run, a nine-episode AI micro-drama, leading its creative direction and post-production. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
+      "On Charged PRO's Run Riya Run, I was AI Creative Director on the nine-episode series, leading creative direction and post-production. Earlier, I edited Star Sports promos at Prime Focus Technologies and long-form comedy featuring Zakir Khan and Biswa Kalyan Rath.",
     ],
   },
 
